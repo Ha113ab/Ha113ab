@@ -1,6 +1,6 @@
 # Haileab T. Bekele
 
-**Solutions Engineer | Network & Pre-Sales | Huawei, Nokia, Cisco | BGP, OSPF, MPLS | CCNA, Security+**
+**Solutions Engineer | Network & Pre-Sales | Huawei| CCNA, Security+, AWS CCP, SAA, SCS
 
 Based in St. Louis, MO — open to relocation in the US.
 
